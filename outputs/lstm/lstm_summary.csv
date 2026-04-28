@@ -1,0 +1,2 @@
+﻿model,pretrained_model,test_loss,test_accuracy,test_f1,best_val_accuracy,epochs,batch_size,max_len,lr,parameters,training_time_seconds
+lstm,,0.3396645537376404,0.8576,0.8680014831294031,0.8606,5,64,256,0.0005,4120962,205.18232488632202

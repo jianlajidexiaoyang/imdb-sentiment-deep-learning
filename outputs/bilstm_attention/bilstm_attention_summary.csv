@@ -1,0 +1,2 @@
+﻿model,pretrained_model,test_loss,test_accuracy,test_f1,best_val_accuracy,epochs,batch_size,max_len,lr,parameters,training_time_seconds
+bilstm_attention,,0.28147103843688964,0.8882,0.8902415079520911,0.8974,5,64,256,0.0005,4565635,425.53990173339844

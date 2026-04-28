@@ -1,0 +1,26 @@
+# dataset
+IMDB Dataset.csv
+*.csv
+
+# keep summary csv if needed
+!outputs/*/*summary.csv
+!outputs/*/*training_history.csv
+
+# model weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# python cache
+__pycache__/
+*.pyc
+
+# environment
+.env
+.venv/
+*.log
+
+# system files
+.DS_Store
+Thumbs.db

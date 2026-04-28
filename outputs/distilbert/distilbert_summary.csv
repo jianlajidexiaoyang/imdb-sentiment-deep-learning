@@ -1,0 +1,2 @@
+﻿model,pretrained_model,test_loss,test_accuracy,test_f1,best_val_accuracy,epochs,batch_size,max_len,lr,parameters,training_time_seconds
+distilbert,distilbert-base-uncased,0.4499482092813821,0.9072,0.9081188118811881,0.9118,2,4,256,2e-05,66955010,1642.72762799263

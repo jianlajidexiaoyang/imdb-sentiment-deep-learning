@@ -1,0 +1,2 @@
+﻿model,pretrained_model,test_loss,test_accuracy,test_f1,best_val_accuracy,epochs,batch_size,max_len,lr,parameters,training_time_seconds
+transformer,,0.33933804492950437,0.8584,0.8551554828150573,0.863,5,64,256,0.0005,4154754,166.42851638793945
